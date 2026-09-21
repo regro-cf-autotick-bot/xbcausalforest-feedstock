@@ -6,12 +6,12 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/xbcausalforest-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xbcausalforest-{{ version }}.tar.gz
   sha256: fbc0f7fc87028ba72bab7de6db2563e34e8501239a18997d4b3babdb066b8969
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
-  number: 5
+  number: 6
 
 requirements:
   build:
